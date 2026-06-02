@@ -1,0 +1,16 @@
+# Sensitive: API keys and credentials
+auth.json
+
+# Runtime data (noisy, machine-specific)
+sessions/
+intercom/
+run-history.jsonl
+
+# Binary tools
+bin/
+
+# NPM dependencies (tracked via package.json + lockfile)
+npm/node_modules/
+
+# Git-cloned extensions (each is its own repo)
+git/

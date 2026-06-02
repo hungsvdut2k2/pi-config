@@ -1,0 +1,45 @@
+{
+  "lastChangelogVersion": "0.78.0",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-v4-pro",
+  "defaultThinkingLevel": "high",
+  "compaction": {
+    "reserveTokens": 848000
+  },
+  "subagents": {
+    "agentOverrides": {
+      "scout": {
+        "model": "deepseek-v4-flash"
+      },
+      "planner": {
+        "model": "deepseek-v4-flash"
+      },
+      "worker": {
+        "model": "deepseek-v4-flash"
+      },
+      "reviewer": {
+        "model": "deepseek-v4-flash"
+      },
+      "context-builder": {
+        "model": "deepseek-v4-flash"
+      },
+      "researcher": {
+        "model": "deepseek-v4-flash"
+      },
+      "delegate": {
+        "model": "deepseek-v4-flash"
+      },
+      "oracle": {
+        "model": "deepseek-v4-flash"
+      }
+    }
+  },
+  "packages": [
+    "git:github.com/obra/superpowers-skills",
+    "npm:pi-subagents",
+    "npm:pi-intercom"
+  ],
+  "retry": {
+    "enabled": true
+  }
+}
