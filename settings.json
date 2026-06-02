@@ -38,7 +38,12 @@
     "git:github.com/obra/superpowers-skills",
     "npm:pi-subagents",
     "npm:pi-intercom",
-    "npm:pi-web-access"
+    "npm:pi-web-access",
+    "npm:pi-bar",
+    "npm:pi-markdown-preview",
+    "npm:pi-mcp-extension",
+    "npm:pi-lens",
+    "npm:pi-studio"
   ],
   "retry": {
     "enabled": true
