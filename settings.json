@@ -37,7 +37,8 @@
   "packages": [
     "git:github.com/obra/superpowers-skills",
     "npm:pi-subagents",
-    "npm:pi-intercom"
+    "npm:pi-intercom",
+    "npm:pi-web-access"
   ],
   "retry": {
     "enabled": true
