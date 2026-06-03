@@ -4,6 +4,7 @@ auth.json
 # Runtime data (noisy, machine-specific)
 sessions/
 intercom/
+pi-studio/
 run-history.jsonl
 
 # Binary tools
