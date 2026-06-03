@@ -4,7 +4,9 @@
   "defaultModel": "deepseek-v4-pro",
   "defaultThinkingLevel": "high",
   "compaction": {
-    "reserveTokens": 848000
+    "enabled": true,
+    "reserveTokens": 848576,
+    "keepRecentTokens": 20000
   },
   "subagents": {
     "agentOverrides": {
